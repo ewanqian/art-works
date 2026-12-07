@@ -35,5 +35,6 @@ This is a **public** repository. No private client assets, unlicensed media/code
 - 《反向神经谱 / Reverse Neural Score》 — see `works/reverse-neural-score.md` (provisional concept for a musical/neurological-feedback performance).
 - Artistic grammar and reuse principles — `lineages/2026-creative-vocabulary.md`.
 - Planning and status — `plans/2026-work-register.md`.
+- WORKS & NOTES — [long-term magazine editorial plan / 长期杂志编辑计划](plans/works-and-notes-editorial-plan.md).
 
 **Last established:** 2026-11-09. Implementation and release status must be verified against the relevant project repositories before public use.
