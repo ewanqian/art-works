@@ -65,3 +65,19 @@ WORKS & NOTES 是钱誉文的个人创作与观察刊物：作品编年、制作
 - 第一轮优先推进 TIMER / Drop Flow 图文审读；不把这次局部审读称为 R07 正式出版。
 - 下一次编辑应先回读当前审读稿，补早期真实照片与工程记录，校正形态的对话关联、具体术语和内部展演日期，再扩展其他项目。
 - 本计划只记录公开安全的编辑范围；私有证据和作者审阅意见留在原编辑空间。
+
+### 图文审读稿 R01 图版索引（2026-12-07）
+
+| 图号 | 源文件 | 类型 / 校对 |
+|---|---|---|
+| 01 | [加载计划入口](https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/main/organization/works/drop-flow-series/assets/drop-flow-ufo/stage/20240822_ufo-loadingcamp_stage_01.jpg) | 4000×2652，场地照片 |
+| 02 | [加载计划活动](https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/main/organization/works/drop-flow-series/assets/drop-flow-ufo/stage/20240822_ufo-loadingcamp_stage_02.jpg) | 3000×2016，活动照片 |
+| 候补 | [UFO 媒体实验室介绍现场](https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/main/organization/works/drop-flow-series/assets/drop-flow-ufo/stage/20240822_ufo-loadingcamp_stage_03.jpg) | 3000×2001，活动照片 |
+| 03 | [TIMER 视频封面](https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/main/organization/works/drop-flow-series/assets/timer/stage/20240926_timer_bilibili-cover_01.jpg) | 1920×1080，作品画面 |
+| 04 | [TIMER 环形屏现场](https://github.com/ewanqian/portfolio/blob/main/assets/shared-project-media/2026/timer-ufo-stage.jpg) | 720×547，预览图 |
+| 05 | [滴流早期工程测试视频封面](https://github.com/VIRTURA-SPACEPORT/VIRTURA-SpacePort/blob/main/organization/works/drop-flow-series/assets/drop-flow-1.0/stage/20250407_dropflow-1.0_bilibili-cover_01.jpg) | 1080×810，工作画面 |
+| 06 | [滴流创作营](https://github.com/ewanqian/portfolio/blob/main/assets/shared-project-media/2026/dropflow-camp-stage.jpg) | 720×343，预览图 |
+| 07 | [Rooooooom719](https://github.com/ewanqian/portfolio/blob/main/assets/shared-project-media/2026/dropflow-room719-stage.jpg) | 720×418，预览图 |
+| 08 | [杭州双年展](https://github.com/ewanqian/portfolio/blob/main/assets/shared-project-media/2026/dropflow-hangzhou-performance.jpg) | 720×584，预览图 |
+
+上述 8 张入稿图片已在审读文档中插入；来源文件均读取并检查画面及尺寸，原画幅保留。01/02/候补不是 TIMER 演出照片。摄影及版权仍需作者和团队核对。原图留在各自源仓库，不重复存储。另见[《形态的对话》项目档案](https://github.com/ewanqian/portfolio/blob/main/works/dialogue-of-forms.html)：钱誉文与沈轩 2025 年共同创作，2026 年在「数字苔原」展出。与苗圃扫描的具体谱系留待素材核验。
