@@ -30,6 +30,7 @@ This is a **public** repository. No private client assets, unlicensed media/code
 
 ## Initial cross-repository index
 
+- 《月球无需真实存在 / The Moon Need Not Be Real》（2026）— [演出、球阵延迟与圆形标记研究](works/the-moon-need-not-be-real-2026.md)。
 - 《一眼万千》（2023）— [作品观念、安昌光影艺术季现场记录与四张原始 JPEG](works/one-glance-ten-thousand-2023.md)；2023 年作品，四张原始现场照片已按哈希完整归档。
 - 《无需进一步输入 / No Further Input Required》 — see `works/no-further-input-required.md` (artistic identity); original implementation remains separate.
 - 《反向神经谱 / Reverse Neural Score》 — see `works/reverse-neural-score.md` (provisional concept for a musical/neurological-feedback performance).
